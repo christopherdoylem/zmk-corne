@@ -19,7 +19,7 @@
 #
 ---
 include:
-  - board: mikoto@7.2
+  - board: mikoto@7.2.0//zmk
     shield: corne_left nice_oled
-  - board: mikoto@7.2
+  - board: mikoto@7.2.0//zmk
     shield: corne_right nice_oled
